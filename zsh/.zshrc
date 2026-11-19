@@ -145,6 +145,23 @@ alias gb='git branch'
 alias gp='git push'
 alias gf='git fetch'
 
+# --- Kubernetes ---
+# 破壊系（delete）は短縮せず、毎回 kubectl delete と打つ（rm を上書きしない方針と同じ）
+# 補完は Homebrew の _kubectl を compinit が拾うので `kubectl completion` は読み込まない（起動が遅くなる）
+if (( $+commands[kubectl] )); then
+  alias k='kubectl'
+  alias kg='kubectl get'
+  alias kgp='kubectl get pods'
+  alias kgpa='kubectl get pods -A'  # 全 namespace
+  alias kgs='kubectl get services'
+  alias kgd='kubectl get deployments'
+  alias kgn='kubectl get nodes'
+  alias kd='kubectl describe'
+  alias kl='kubectl logs'
+  alias ke='kubectl exec -it'
+  alias ka='kubectl apply -f'
+fi
+
 # --- Claude ---
 # cc はシステムの C コンパイラ (/usr/bin/cc) と衝突するため cl にする
 if (( $+commands[claude] )); then
