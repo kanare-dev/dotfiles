@@ -273,12 +273,15 @@ disabled = false
 format = "[  󰸏 $profile]($style)"
 style = "fg:aws_orange"
 
-# Kubernetes（現在のコンテキストと namespace。誤操作を防ぐため常に表示する）
+# Kubernetes（現在のコンテキストと namespace）
+# 検出条件を指定しないと全ディレクトリで表示されるため、k8s 関連のファイル/フォルダがある場所に限定する
 [kubernetes]
 disabled = false
 format = "[  $symbol$context( \\($namespace\\))]($style)"
 symbol = "󱃾 "
 style = "fg:k8s_blue"
+detect_files = ["kustomization.yaml", "kustomization.yml", "Chart.yaml", "skaffold.yaml", "Tiltfile", "helmfile.yaml"]
+detect_folders = ["k8s", "kubernetes", "manifests", "charts", "helm"]
 
 # Docker コンテキスト
 [docker_context]
