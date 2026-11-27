@@ -25,6 +25,18 @@ return {
         section_separators = "",
         component_separators = "",
       },
+      sections = {
+        -- lazy.nvim の更新待ちがあるときだけ件数を出す（例: 󰚰 3）
+        lualine_x = {
+          {
+            function() return require("lazy.status").updates() end,
+            cond = function() return require("lazy.status").has_updates() end,
+          },
+          "encoding",
+          "fileformat",
+          "filetype",
+        },
+      },
     },
   },
   {

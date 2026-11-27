@@ -16,7 +16,8 @@ vim.opt.rtp:prepend(lazypath)
 require("lazy").setup({
   { import = "plugins" },
 }, {
-  checker = { enabled = true },
+  -- 更新の確認は裏で行い、件数はステータスラインに出す（起動時の通知で Enter 待ちにしない）
+  checker = { enabled = true, notify = false },
   change_detection = { notify = false },
 })
 
