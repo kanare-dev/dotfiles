@@ -20,6 +20,7 @@
 - **ghostty**: Ghostty ターミナル設定 (macOS: `~/Library/Application Support/com.mitchellh.ghostty/config`、共通: `~/.config/ghostty/config`)
 - **fastfetch**: fastfetch の表示設定 (`~/.config/fastfetch/config.jsonc`、Nerd Font アイコン付きの項目名)
 - **vscode**: VSCode のユーザー設定 (macOS: `~/Library/Application Support/Code/User/settings.json`、Linux: `~/.config/Code/User/settings.json`)
+- **kensington**: KensingtonWorks の設定のバックアップ（`kensington/settings.json`。リンクはせず、アプリからのインポート用）
 - **Brewfile / Brewfile.extra**: 入れているツールの台帳（リンクはせず `brew bundle` で使う）。`Brewfile` は全マシン共通の最小セット、`Brewfile.extra` は重いツールや macOS 専用の GUI アプリ（cask）
 
 ## git のローカル分離（推奨）
@@ -137,6 +138,8 @@ dotfiles/
 ├── fastfetch/
 │   └── config.jsonc
 ├── vscode/
+│   └── settings.json
+├── kensington/
 │   └── settings.json
 ├── docs/
 │   ├── cli-tips.md
