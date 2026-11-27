@@ -62,6 +62,9 @@
   "terminal.integrated.fontFamily": "JetBrainsMono Nerd Font, PlemolJP Console NF, Menlo, Monaco, 'Courier New', monospace",
   // ターミナル起動時の初期ヒントを非表示
   "terminal.integrated.initialHint": false,
+  // コマンドの成功・失敗を音で通知
+  "accessibility.signals.terminalCommandSucceeded": { "sound": "on" },
+  "accessibility.signals.terminalCommandFailed": { "sound": "on" },
 
   // ========================================
   // Window
@@ -70,6 +73,8 @@
   "window.autoDetectColorScheme": true,
   // UIの密度をコンパクトにする
   "window.density.layout": "compact",
+  // ウィンドウ全体を少し縮小表示
+  "window.zoomLevel": -0.25,
 
   // ========================================
   // Workbench
@@ -78,6 +83,8 @@
   "workbench.activityBar.location": "top",
   // エディタのアクションボタンをタイトルバーに表示
   "workbench.editor.editorActionsLocation": "titleBar",
+  // 共有機能(実験的)を有効化
+  "workbench.experimental.share.enabled": true,
   "workbench.iconTheme": "vscode-icons",
   // 自動切り替え時のテーマ(ダーク/ライト)
   "workbench.preferredDarkColorTheme": "One Dark Pro",
