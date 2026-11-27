@@ -102,7 +102,7 @@ Telescope内の操作:
 
 1. `:Lazy update` で更新し、動作に問題がないか確認する。
 2. 更新で `lazy-lock.json` が書き換わるので、リポジトリにコミットする（例: `chore(nvim): lazy-lock.json のプラグインを更新`）。
-3. 不具合が出たら `:Lazy restore` で `lazy-lock.json` の状態に戻す。
+3. 不具合が出たら、`git checkout nvim/lazy-lock.json` で lockfile を戻してから `:Lazy restore` を実行し、更新前のバージョンに戻す。
 
 `lazy-lock.json` は `~/.config/nvim/` 配下のリンク経由でリポジトリ内のファイルを直接更新する。
 別マシンでは `git pull` 後に `:Lazy restore` を実行すると、同じバージョンに揃えられる。
