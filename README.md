@@ -14,7 +14,7 @@
 - **git**: `.gitconfig` と `.gitignore_global` 設定ファイル
 - **starship**: プロンプトカスタマイズ設定 (`starship.toml`)
 - **nvim**: Neovim 設定 (`~/.config/nvim`)
-- **claude**: Claude Code のユーザー設定 (`~/.claude/settings.json`)、グローバル指示 (`~/.claude/CLAUDE.md`)、Markdown 編集後に markdownlint を走らせるフック (`~/.claude/hooks/markdownlint.sh`)
+- **claude**: Claude Code のユーザー設定 (`~/.claude/settings.json`)、グローバル指示 (`~/.claude/CLAUDE.md`)、Markdown 編集後に markdownlint を走らせるフック (`~/.claude/hooks/markdownlint.sh`)、スキル `stack-diagram` (`~/.claude/skills/stack-diagram`、ディレクトリ単位でリンク)
 - **markdownlint**: markdownlint-cli2 のグローバル設定 (`~/.markdownlint-cli2.jsonc`、MD013 を無効化)
 - **ccstatusline**: Claude Code ステータスライン設定 (`~/.config/ccstatusline/` 配下の `settings.json` と、バー描画用スクリプト。詳細は [claude/README.md](claude/README.md))
 - **ghostty**: Ghostty ターミナル設定 (macOS: `~/Library/Application Support/com.mitchellh.ghostty/config`、共通: `~/.config/ghostty/config`)
@@ -126,6 +126,8 @@ dotfiles/
 │   ├── README.md
 │   ├── hooks/
 │   │   └── markdownlint.sh
+│   ├── skills/
+│   │   └── stack-diagram/
 │   └── ccstatusline/
 │       ├── settings.json
 │       ├── context-bar.sh

@@ -16,6 +16,7 @@ SYMLINKS=(
     "$HOME/.claude/settings.json"
     "$HOME/.claude/CLAUDE.md"
     "$HOME/.claude/hooks/markdownlint.sh"
+    "$HOME/.claude/skills/stack-diagram"
     "$HOME/.markdownlint-cli2.jsonc"
     "$HOME/.config/ccstatusline/settings.json"
     "$HOME/.config/ccstatusline/context-bar.sh"
