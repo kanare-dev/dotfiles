@@ -24,6 +24,8 @@
   "explorer.confirmDelete": false,
   // OSのファイルをペーストする際の確認ダイアログを出さない
   "explorer.confirmPasteNative": false,
+  // ドラッグ&ドロップでの移動時の確認ダイアログを出さない
+  "explorer.confirmDragAndDrop": false,
 
   // ========================================
   // Files
