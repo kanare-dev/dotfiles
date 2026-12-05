@@ -69,7 +69,8 @@
     "drawio@drawio": true,
     "notion@anthropic-plugin-directory": true,
     "skill-creator@anthropic-plugin-directory": true,
-    "obsidian@obsidian-skills": true
+    "obsidian@obsidian-skills": true,
+    "frontend-slides@frontend-slides": true
   },
   "extraKnownMarketplaces": {
     "drawio": {
@@ -82,6 +83,12 @@
       "source": {
         "source": "github",
         "repo": "obsidianmd/obsidian-skills"
+      }
+    },
+    "frontend-slides": {
+      "source": {
+        "source": "github",
+        "repo": "zarazhangrui/frontend-slides"
       }
     }
   },
