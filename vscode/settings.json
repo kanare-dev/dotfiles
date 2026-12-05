@@ -16,6 +16,8 @@
   "editor.formatOnSave": true,
   // ミニマップを非表示
   "editor.minimap.enabled": false,
+  // スクリーンリーダーの最適化を無効にする（検知時の確認ダイアログも出さない）
+  "editor.accessibilitySupport": "off",
 
   // ========================================
   // Explorer
