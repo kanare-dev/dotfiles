@@ -7,7 +7,15 @@
       "Bash(git log:*)",
       "Bash(git show:*)",
       "Bash(ls:*)",
-      "Bash(bash -n:*)"
+      "Bash(bash -n:*)",
+      "Bash(dig *)",
+      "mcp__claude-in-chrome__tabs_context_mcp",
+      "mcp__claude-in-chrome__find",
+      "mcp__claude-in-chrome__get_page_text",
+      "mcp__claude-in-chrome__read_page",
+      "mcp__claude_ai_Gmail__search_threads",
+      "mcp__playwright__browser_take_screenshot",
+      "mcp__playwright__browser_wait_for"
     ],
     "ask": [
       "Bash(git push:*)"
