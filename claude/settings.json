@@ -1,7 +1,7 @@
 {
   "model": "opusplan",
   "permissions": {
-    "defaultMode": "acceptEdits",
+    "defaultMode": "auto",
     "allow": [
       "Bash(git add:*)",
       "Bash(git commit:*)",
@@ -12,6 +12,8 @@
       "Bash(ls:*)",
       "Bash(bash -n:*)",
       "Bash(dig *)",
+      "WebSearch",
+      "WebFetch",
       "mcp__claude-in-chrome__tabs_context_mcp",
       "mcp__claude-in-chrome__find",
       "mcp__claude-in-chrome__get_page_text",
