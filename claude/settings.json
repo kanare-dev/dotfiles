@@ -49,7 +49,7 @@
         "hooks": [
           {
             "type": "command",
-            "command": "command -v afplay >/dev/null && afplay /System/Library/Sounds/Pop.aiff || true",
+            "command": "bash \"$HOME/.claude/hooks/notify.sh\"",
             "async": true
           }
         ]
@@ -60,7 +60,30 @@
         "hooks": [
           {
             "type": "command",
-            "command": "command -v afplay >/dev/null && afplay /System/Library/Sounds/Morse.aiff || true",
+            "command": "bash \"$HOME/.claude/hooks/notify.sh\"",
+            "async": true
+          }
+        ]
+      }
+    ],
+    "StopFailure": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "bash \"$HOME/.claude/hooks/notify.sh\"",
+            "async": true
+          }
+        ]
+      }
+    ],
+    "Notification": [
+      {
+        "matcher": "elicitation_dialog",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "bash \"$HOME/.claude/hooks/notify.sh\"",
             "async": true
           }
         ]

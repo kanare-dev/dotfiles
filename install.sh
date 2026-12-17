@@ -127,6 +127,7 @@ create_symlink "$DOTFILES_DIR/claude/settings.json" "$HOME/.claude/settings.json
 create_symlink "$DOTFILES_DIR/claude/CLAUDE.md" "$HOME/.claude/CLAUDE.md"
 mkdir -p "$HOME/.claude/hooks"
 create_symlink "$DOTFILES_DIR/claude/hooks/markdownlint.sh" "$HOME/.claude/hooks/markdownlint.sh"
+create_symlink "$DOTFILES_DIR/claude/hooks/notify.sh" "$HOME/.claude/hooks/notify.sh"
 # スキル（ディレクトリ単位でリンクする。~/.claude/skills/ には同期されたスキルなども混在するため、
 # 管理対象のスキルだけをここに足す。frontend-slides はプラグイン経由なのでリンクしない）
 mkdir -p "$HOME/.claude/skills"
