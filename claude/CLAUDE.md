@@ -4,6 +4,13 @@
 
 Respond in Japanese unless the user writes in another language.
 
+## Questions
+
+- When a response contains two or more questions to the user, number them (1., 2., ...) so the user can answer by number.
+- For yes/no questions, write the hint in lowercase as `(y/n)`, so the user can answer with just `y` / `n`.
+- Treat short replies as answers, case-insensitively: `y` / `はい` / `お願い` mean yes, `n` / `いいえ` mean no. For numbered questions, accept per-number answers such as `1: y  2: n` or `1 y 2 n`.
+- Don't ask the user to type a specific Japanese single character; they may answer in Japanese on a phone keyboard, so always accept `はい` / `いいえ` as well.
+
 ## Git
 
 - Commit messages: use Conventional Commits (`type(scope): summary`), e.g. `fix(api): handle empty response body`.
