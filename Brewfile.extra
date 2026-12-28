@@ -118,6 +118,12 @@ if OS.mac?
   cask "appcleaner"                     # アプリを関連ファイルごと削除するアンインストーラ
   cask "betterdisplay"                  # ディスプレイ管理ツール（解像度・HiDPI など）
   cask "monitorcontrol"                 # 外部モニタの輝度・音量を制御
+  cask "karabiner-elements"             # キーボードのキー割り当てを変更・カスタマイズ
+  cask "logi-options+"                  # Logitech のマウス・キーボード設定ツール
+  cask "etcher"                         # balenaEtcher: OS イメージを USB / SD カードに書き込む
+  cask "tailscale-app"                  # WireGuard ベースのメッシュ VPN（Tailscale）
+  cask "google-drive"                   # Google ドライブのデスクトップ同期クライアント
+  cask "ankerwork"                      # Anker の Web カメラ・スピーカーフォンの設定ツール
 
   # --- クリエイティブ・メディア ---
   cask "drawio"                         # フローチャートや構成図を描くダイアグラムエディタ
