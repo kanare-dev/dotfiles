@@ -51,17 +51,98 @@ brew "typst"                    # Markdown 風の記法で書ける、LaTeX の�
 
 # ==== macOS 専用 (GUI アプリ・フォント) ====
 if OS.mac?
+  brew "mas"                            # Mac App Store をコマンドラインから操作（検索・インストール・更新）
+
+  # --- ターミナル ---
   cask "cmux"                           # Ghostty ベースのターミナル（縦タブ、AI コーディングエージェント向けの通知）
+  cask "ghostty"                        # プラットフォームネイティブ UI と GPU 描画の高速ターミナル
+  cask "iterm2"                         # macOS 標準 Terminal の代替となる高機能ターミナル
+  cask "warp"                           # Rust 製のモダンなターミナル（コマンド単位のブロック表示）
+  cask "wezterm"                        # GPU 描画のクロスプラットフォーム端末エミュレータ兼マルチプレクサ
+
+  # --- エディタ・IDE ---
+  cask "visual-studio-code"             # オープンソースのコードエディタ
+  cask "zed"                            # Rust 製の高速なマルチプレイヤー対応コードエディタ
+  cask "macvim-app"                     # macOS ネイティブ GUI の Vim
+  cask "kiro"                           # 仕様駆動開発に対応したエージェント中心の IDE
+  cask "antigravity"                    # エージェント指向の開発プラットフォーム
+  cask "devin-desktop"                  # AI エージェントのコマンドセンターを備えたエージェント型 IDE
+
+  # --- AI ---
+  cask "claude"                         # Anthropic 公式の Claude デスクトップアプリ
+  cask "chatgpt"                        # OpenAI 公式の ChatGPT デスクトップアプリ
+  cask "chatgpt-classic"                # OpenAI の旧 ChatGPT デスクトップアプリ
+  cask "codex"                          # OpenAI のコーディングエージェント
   cask "copilot-cli"                    # GitHub Copilot をターミナルから使うコーディングエージェント CLI
+  cask "ollama-app"                     # 大規模言語モデルをローカルで動かす
+  cask "superwhisper"                   # LLM による整形付きの音声入力ツール
+
+  # --- 開発・インフラ ---
+  cask "orbstack"                       # 軽量で高速な Docker / Linux VM 環境（Docker Desktop の代替）
+  cask "utm"                            # QEMU ベースの仮想マシン UI
+  cask "headlamp"                       # Kubernetes の GUI
+  cask "github"                         # GitHub Desktop（リポジトリ操作のデスクトップクライアント）
+  cask "postman"                        # API 開発・テストのコラボレーションツール
+  cask "wireshark-app"                  # ネットワークパケットを解析するプロトコルアナライザ
+  cask "temurin@17"                     # Eclipse Adoptium の JDK 17
+
+  # --- ブラウザ ---
+  cask "google-chrome"                  # Google Chrome
+  cask "google-chrome@canary"           # Chrome の先行ビルド版
+  cask "firefox"                        # Mozilla Firefox
+  cask "brave-browser"                  # プライバシー重視のブラウザ
+  cask "vivaldi"                        # メール機能も内蔵した高カスタマイズ性のブラウザ
+  cask "orion"                          # WebKit ベースのブラウザ
+  cask "zen"                            # Gecko ベースのブラウザ
+  cask "thebrowsercompany-dia"          # Dia: AI 統合のブラウザ
+  cask "comet"                          # AI アシスタント統合のブラウザ
+  cask "tor-browser"                    # 匿名性を重視した Tor ブラウザ
+
+  # --- 生産性・コミュニケーション ---
+  cask "1password"                      # パスワードマネージャ
+  cask "raycast"                        # キー操作でツールやアプリを呼び出すランチャー
+  cask "notion"                         # 文書・計画・共同作業のワークスペース
+  cask "obsidian"                       # ローカルの Markdown フォルダ上に作るナレッジベース
+  cask "linear"                         # ソフトウェア開発のタスク・バグ管理
+  cask "slack"                          # チームコミュニケーション
+  cask "discord"                        # 音声・テキストチャット
+  cask "mimestream"                     # Gmail 向けネイティブメールクライアント
+  cask "readdle-spark"                  # メールクライアント
+  cask "thunderbird"                    # Mozilla のメールクライアント
+
+  # --- ウィンドウ・システム ---
+  cask "alt-tab"                        # Windows 風の Alt-Tab ウィンドウ切り替え
+  cask "rectangle"                      # キー操作・スナップでウィンドウの移動とリサイズ
+  cask "windowkeys"                     # ウィンドウタイリング用のキーボードショートカット
+  cask "stats"                          # メニューバーのシステムモニタ
+  cask "appcleaner"                     # アプリを関連ファイルごと削除するアンインストーラ
+  cask "betterdisplay"                  # ディスプレイ管理ツール（解像度・HiDPI など）
+  cask "monitorcontrol"                 # 外部モニタの輝度・音量を制御
+
+  # --- クリエイティブ・メディア ---
   cask "drawio"                         # フローチャートや構成図を描くダイアグラムエディタ
+  cask "figma"                          # デザインの共同編集ツール
+  cask "blender"                        # 3D 制作スイート
+  cask "gimp"                           # オープンソースの画像編集ソフト
+  cask "audacity"                       # マルチトラックの音声エディタ・レコーダ
+  cask "obs"                            # ライブ配信・画面録画ソフト
+  cask "iina"                           # オープンソースのメディアプレイヤー
+  cask "vlc"                            # マルチメディアプレイヤー
+  cask "supercollider"                  # 音響合成・アルゴリズミック作曲のためのサーバー・言語・IDE
+  cask "spotify"                        # 音楽ストリーミング
+
+  # --- ゲーム ---
+  cask "steam"                          # ゲーム配信プラットフォーム
+  cask "epic-games"                     # Epic Games のランチャー
+
+  # --- フォント ---
+  cask "font-jetbrains-mono"            # プログラミング向け等幅フォント（リガチャ対応）
   cask "font-jetbrains-mono-nerd-font"  # JetBrains Mono にアイコン用グリフを加えたフォント（eza --icons で使用）
   cask "font-plemol-jp-nf"              # 日本語等幅フォント PlemolJP + Nerd Font（JetBrains Mono に無い「℃」や日本語のフォールバック用）
-  cask "iterm2"                         # macOS 標準 Terminal の代替となる高機能ターミナル
-  cask "macvim-app"                     # macOS ネイティブ GUI の Vim
-  cask "supercollider"                  # 音響合成・アルゴリズミック作曲のためのサーバー・言語・IDE
-  cask "warp"                           # Rust 製のモダンなターミナル（コマンド単位のブロック表示）
-  cask "wireshark-app"                  # ネットワークパケットを解析するプロトコルアナライザ
+  cask "font-hackgen"                   # Hack と源柔ゴシックを合成した日本語プログラミングフォント
+  cask "font-udev-gothic"               # BIZ UD ゴシックと JetBrains Mono を合成した日本語プログラミングフォント
+  cask "font-ibm-plex-mono"             # IBM Plex の等幅フォント
 end
 
 # ==== Brew 管理外 (手動で入れたもの) ====
-# Claude Code / Ghostty / VSCode など公式インストーラ・dmg で入れたもの
+# Claude Code など公式インストーラで入れたもの、および Mac App Store のアプリ

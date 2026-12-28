@@ -53,6 +53,7 @@ brew "fastfetch"                # OS やハードウェアの情報を見栄え�
 brew "git"                      # 分散型バージョン管理システム
 brew "git-delta"                # delta: 構文ハイライトと左右比較に対応した git diff 用ページャ
 brew "difftastic"               # difft: 構文木を解釈して構造単位で差分を出す diff（整形のみの変更に惑わされない）
+brew "git-lfs"                  # git で大きなバイナリを扱うための拡張（実体を外部ストレージに置く）
 brew "gh"                       # GitHub の CLI（PR・Issue・リポジトリの操作）
 brew "glab"                     # GitLab の CLI（MR・Issue・パイプラインの操作）
 brew "gitleaks"                 # git リポジトリへのシークレット（鍵・トークン）の混入を検出
