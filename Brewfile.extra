@@ -182,3 +182,4 @@ end
 
 # ==== Brew 管理外 (手動で入れたもの) ====
 # Claude Code など公式インストーラで入れたもの。Cask も App Store にも無いアプリ（Muse(Meta)・Facet・KensingtonWorks など）
+# - Muse (Meta): https://ai.meta.com/muse/download/ から入れる（App Store に偽物があるので注意。brew の muse cask は別アプリ）
