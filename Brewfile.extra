@@ -1,7 +1,7 @@
 # Brewfile.extra
 #
 # 思想: 全マシンには要らないツールの置き場。Brewfile（共通セット）に加えて、必要なマシンだけで流す。
-# - ソースビルドになりやすく重いもの（go / node / ansible など）、インフラ・ドキュメント系、macOS 専用の GUI アプリ
+# - ソースビルドになりやすく重いもの（go / node / ansible など）、インフラ・ドキュメント系、macOS 専用の GUI アプリ、Mac App Store のアプリ（mas）
 # - 書き方は Brewfile に合わせる（カテゴリ分けと説明コメント。cask は `if OS.mac?` 内）
 #
 #   brew bundle --file=Brewfile.extra
@@ -131,6 +131,12 @@ if OS.mac?
   cask "supercollider"                  # 音響合成・アルゴリズミック作曲のためのサーバー・言語・IDE
   cask "spotify"                        # 音楽ストリーミング
 
+  # --- App Store から移した cask ---
+  cask "coteditor"                      # 軽量なネイティブ テキストエディタ
+  cask "microsoft-outlook"              # Microsoft のメールクライアント
+  cask "onedrive"                       # Microsoft のクラウドストレージ同期
+  cask "windows-app"                    # Windows PC・クラウド PC へのリモートデスクトップ（旧 Microsoft Remote Desktop）
+
   # --- ゲーム ---
   cask "steam"                          # ゲーム配信プラットフォーム
   cask "epic-games"                     # Epic Games のランチャー
@@ -144,5 +150,29 @@ if OS.mac?
   cask "font-ibm-plex-mono"             # IBM Plex の等幅フォント
 end
 
+# ==== Mac App Store (mas) ====
+# `brew bundle` が mas 経由でインストールする（App Store にサインイン済みであること。過去に購入・入手済みのアプリが対象）。
+# ID は `mas list` / `mas search <名前>` で確認できる。cask があるものは cask 側に置く。
+if OS.mac?
+  mas "Amphetamine", id: 937984704                    # Mac のスリープを防ぐメニューバーアプリ
+  mas "Brother P-touch Editor", id: 1453365242        # Brother ラベルプリンタ用の編集ソフト
+  mas "Developer", id: 640199958                      # Apple Developer アプリ
+  mas "GarageBand", id: 682658836                     # Apple の音楽制作ソフト
+  mas "iMovie", id: 408981434                         # Apple の動画編集ソフト
+  mas "Jewel Case - Art for Spotify", id: 6757348743  # Spotify 向けのアートワーク表示
+  mas "Keynote", id: 409183694                        # Apple のプレゼンソフト
+  mas "Kindle", id: 302584613                         # Amazon Kindle リーダー
+  mas "LINE", id: 539883307                           # メッセンジャー
+  mas "Microsoft To Do", id: 1274495053               # Microsoft のタスク管理
+  mas "Numbers", id: 409203825                        # Apple の表計算ソフト
+  mas "Pages", id: 409201541                          # Apple の文書作成ソフト
+  mas "Prime Video", id: 545519333                    # Amazon Prime Video
+  mas "RunCat", id: 1429033973                        # メニューバーで CPU 負荷を猫の走りで表示
+  mas "RunCatNeo", id: 6757801838                     # RunCat の新版
+  mas "TestFlight", id: 899247664                     # iOS / macOS アプリのベータ配信
+  mas "WireGuard", id: 1451685025                     # WireGuard VPN クライアント
+  mas "Xcode", id: 497799835                          # Apple の統合開発環境
+end
+
 # ==== Brew 管理外 (手動で入れたもの) ====
-# Claude Code など公式インストーラで入れたもの、および Mac App Store のアプリ
+# Claude Code など公式インストーラで入れたもの。Cask も App Store にも無いアプリ（Muse(Meta)・Facet・KensingtonWorks など）

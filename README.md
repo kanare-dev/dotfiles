@@ -39,7 +39,7 @@ cp ./git/.gitconfig.local.example ~/.gitconfig.local
 ツール一式は Homebrew / Linuxbrew 用の Brewfile にまとめています。共通セットと追加セットの 2 つに分けています:
 
 - `Brewfile`: 全マシン共通の最小セット（Linux VM でも入れる）
-- `Brewfile.extra`: 重いもの（go / node / ansible など）、インフラ・ドキュメント系、macOS 専用の GUI アプリ。必要なマシンだけで流す
+- `Brewfile.extra`: 重いもの（go / node / ansible など）、インフラ・ドキュメント系、macOS 専用の GUI アプリ（cask）と Mac App Store のアプリ（`mas`、App Store にサインイン済みであること）。必要なマシンだけで流す
 
 ```bash
 brew bundle --file=Brewfile            # 共通セット
